@@ -1,5 +1,7 @@
 # jobby
 
+![jobby: loose resume fragments snapping into one clean document](https://res.cloudinary.com/de1eajx01/image/upload/f_auto,q_auto,w_1200/assets/repos/jobby)
+
 A composable framework for job applications: one JSON Resume source, two
 languages, and a sub-second PDF loop you can drive from a TUI, a flag, or your
 own editor.
