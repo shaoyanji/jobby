@@ -34,6 +34,7 @@ Commands:
   i18n-sync      Translate English strings that have no cached German yet
   i18n-review    Interactively verify or rewrite German translations
   stats          Report translation coverage
+  tick           Idempotent pipeline check (writes only on change)
   loadout-edit   Interactively build a named highlight loadout
   render-json    Export the loadout + language view (lossless)
   build-pdf      Export, compile with typst, post-process with pdfcpu
@@ -128,6 +129,8 @@ func main() {
 		err = cmdReview(os.Args[2:])
 	case "stats":
 		err = cmdStats(os.Args[2:])
+	case "tick":
+		err = cmdTick(os.Args[2:])
 	case "loadout-edit":
 		err = cmdLoadoutEdit(os.Args[2:])
 	case "render-json":
