@@ -248,6 +248,7 @@ const (
 	ActionReview  Action = "review"
 	ActionLoadout Action = "loadout"
 	ActionSync    Action = "sync"
+	ActionTick    Action = "tick"
 	ActionBuildEN Action = "build-en"
 	ActionBuildDE Action = "build-de"
 	ActionUnpack  Action = "unpack"
@@ -264,6 +265,7 @@ func Menu() (Action, error) {
 				huh.NewOption("Review German translations", string(ActionReview)),
 				huh.NewOption("Edit a loadout", string(ActionLoadout)),
 				huh.NewOption("Sync missing translations", string(ActionSync)),
+				huh.NewOption("Run idempotent tick check", string(ActionTick)),
 				huh.NewOption("Build English PDF", string(ActionBuildEN)),
 				huh.NewOption("Build German PDF", string(ActionBuildDE)),
 				huh.NewOption("Quit", string(ActionQuit)),

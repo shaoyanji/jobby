@@ -508,6 +508,10 @@ func cmdTUI(args []string) error {
 			if err := cmdSync(base); err != nil {
 				fmt.Fprintf(os.Stderr, "error: %v\n", err)
 			}
+		case tui.ActionTick:
+			if err := cmdTick(base); err != nil {
+				fmt.Fprintf(os.Stderr, "error: %v\n", err)
+			}
 		case tui.ActionBuildEN, tui.ActionBuildDE:
 			lang := "en"
 			if action == tui.ActionBuildDE {

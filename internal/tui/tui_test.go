@@ -28,3 +28,9 @@ func TestClipCollapsesWhitespace(t *testing.T) {
 		t.Errorf("clip truncation = %q", got)
 	}
 }
+
+func TestActionTickDefined(t *testing.T) {
+	if ActionTick != "tick" {
+		t.Fatalf("ActionTick = %q, want %q", ActionTick, "tick")
+	}
+}
